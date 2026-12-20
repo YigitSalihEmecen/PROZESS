@@ -13,4 +13,5 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - run: cargo build --release --workspace
-      - run: cargo test --release --workspace
+      # realtime_* tests benchmark DSP speed; shared CI runners are too noisy for them
+      - run: cargo test --release --workspace -- --skip realtime
