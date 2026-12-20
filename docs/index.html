@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prozess — stylised, clutter-free guitar processor for macOS</title>
+<meta name="description" content="Prozess is a native macOS guitar processor written in Rust: hand-drawn pedals, a mic-able amp, a multitrack timeline for layering takes, string-sensing MIDI with a built-in synth, and live control by AI agents over MCP.">
+<meta name="theme-color" content="#F3EEE3">
+<link rel="canonical" href="https://yigitsalihemecen.github.io/PROZESS/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-256.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prozess">
+<meta property="og:title" content="Prozess — stylised, clutter-free guitar processor">
+<meta property="og:description" content="Native macOS guitar rig in Rust: pedals, amp, multitrack timeline, string sense + synth, and agent control over MCP.">
+<meta property="og:url" content="https://yigitsalihemecen.github.io/PROZESS/">
+<meta property="og:image" content="https://yigitsalihemecen.github.io/PROZESS/assets/screens/pedalboard.png">
+<meta property="og:image:width" content="3000">
+<meta property="og:image:height" content="1880">
+<meta property="og:image:alt" content="The Prozess pedalboard: fuzz, phaser, octave and distortion pedals on cream paper">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prozess — stylised, clutter-free guitar processor">
+<meta name="twitter:description" content="Native macOS guitar rig in Rust: pedals, amp, multitrack timeline, string sense + synth, and agent control over MCP.">
+<meta name="twitter:image" content="https://yigitsalihemecen.github.io/PROZESS/assets/screens/pedalboard.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:wght@600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="assets/web/pedalboard-1600.png" imagesrcset="assets/web/pedalboard-1600.png 1600w, assets/screens/pedalboard.png 3000w" imagesizes="(max-width: 1240px) 100vw, 1200px">
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-laptop" viewBox="0 0 34 34"><g fill="none" stroke="#121212" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="6" width="26" height="17" rx="2.5" fill="#FFFCF5"/><path d="M0 25h34l-2.5 4h-29z" fill="#FFFCF5"/><path d="M17 10v7.5M13.4 13.6l3.6 3.9 3.6-3.9"/></g></symbol>
+  <symbol id="i-box" viewBox="0 0 34 34"><g fill="#FFFCF5" stroke="#121212" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11h28v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><rect x="1" y="5" width="32" height="7" rx="1.5"/><path d="M17 15v8M13.6 20l3.4 3.6 3.4-3.6" fill="none"/></g></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Prozess home"><img src="assets/logo.svg" alt="Prozeß" width="215" height="96"></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#pedals">Pedals</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#agents">Agents</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a class="btn small" href="https://github.com/YigitSalihEmecen/PROZESS">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <span class="blob sun" aria-hidden="true"></span>
+      <span class="blob dot" aria-hidden="true"></span>
+      <span class="blob tile" aria-hidden="true"></span>
+      <div class="hero-text">
+        <span class="kicker"><i></i>v0.1.0 · Native macOS · Apple Silicon</span>
+        <h1>Stylised, clutter&#8209;free <span class="mark">guitar processor.</span></h1>
+        <p class="lede">Pedals you can watch breathe, an amp you mic by hand, a timeline for layering takes, and an engine your AI agent can play. Written in Rust, running on CoreAudio. Plug in and play.</p>
+        <div class="ctas">
+          <a class="btn primary" href="https://github.com/YigitSalihEmecen/PROZESS/releases/latest/download/Prozess-macOS-arm64.dmg">
+            <span class="tile"><svg aria-hidden="true"><use href="#i-laptop"/></svg></span>
+            <span><b>Download for macOS</b><small>Apple Silicon · .dmg · v0.1.0</small></span>
+          </a>
+          <a class="btn zip" href="https://github.com/YigitSalihEmecen/PROZESS/releases/latest/download/Prozess-macOS-arm64.zip">
+            <span class="tile"><svg aria-hidden="true"><use href="#i-box"/></svg></span>
+            <span><b>Download .zip</b><small>Apple Silicon · .zip · v0.1.0</small></span>
+          </a>
+        </div>
+        <p class="meta">macOS 13+ · not notarized yet — <a href="#install">read the two-click install</a></p>
+      </div>
+      <figure class="shot">
+        <span class="blob knob" aria-hidden="true"></span>
+        <div class="frame">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Prozess — pedalboard</span></div>
+          <img src="assets/web/pedalboard-1600.png" srcset="assets/web/pedalboard-1600.png 1600w, assets/screens/pedalboard.png 3000w" sizes="(max-width: 1240px) 100vw, 1200px" width="1600" height="1003" fetchpriority="high" alt="The Prozess main window: a metronome and CPU readout in the top bar, input and output routing, and a pedalboard with yellow Fuzz, cream Phaser, black Octave and red Distortion pedals, with the amp peeking in from the right.">
+        </div>
+      </figure>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div>
+      <span>Fuzz<b>✦</b>Phaser<b>✦</b>Octave<b>✦</b>Distortion<b>✦</b>Ghost Bass<b>✦</b>Reverb<b>✦</b>Amp &amp; Cab<b>✦</b>Timeline<b>✦</b>String Sense<b>✦</b>Synth<b>✦</b>MCP<b>✦</b></span>
+      <span>Fuzz<b>✦</b>Phaser<b>✦</b>Octave<b>✦</b>Distortion<b>✦</b>Ghost Bass<b>✦</b>Reverb<b>✦</b>Amp &amp; Cab<b>✦</b>Timeline<b>✦</b>String Sense<b>✦</b>Synth<b>✦</b>MCP<b>✦</b></span>
+    </div>
+  </div>
+
+  <section id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="label">The idea</span><h2 id="why-h">Nothing between you and <span class="mark">the tone.</span></h2></div>
+        <p>No menus to dig through, no tiny parameter lists. Every pedal is drawn as an object with its own shape, graphic and controls, and everything moves when you play.</p>
+      </div>
+      <div class="pillars">
+        <div class="card reveal">
+          <span class="ico" style="background:var(--yellow)"><svg viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3"/></svg></span>
+          <h3>Plug and play</h3>
+          <p>Picks up your external audio interface on its own and follows the loudest input channel (AUTO), so either jack just works.</p>
+        </div>
+        <div class="card reveal">
+          <span class="ico" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16"/><path d="M3 15h4M10 8h4M17 13h4"/></svg></span>
+          <h3>Smooth everything</h3>
+          <p>Every parameter is smoothed and animated: no zipper noise, no clicks, and graphics that react to the knobs.</p>
+        </div>
+        <div class="card reveal">
+          <span class="ico" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="#FFFCF5"/></svg></span>
+          <h3>Presets for all</h3>
+          <p>Each pedal, the amp and the synth ship with presets, from <em>Octave Funk</em> to <em>Choir Loft</em> and <em>Plexi Crunch</em>.</p>
+        </div>
+        <div class="card reveal">
+          <span class="ico" style="background:var(--card)"><svg viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg></span>
+          <h3>Drag to reorder</h3>
+          <p>Drag pedals around to rewire the chain. The board scrolls sideways and springs to fit when panels open.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pedals" aria-labelledby="pedals-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="label">The pedalboard</span><h2 id="pedals-h">Six pedals, <span class="mark">six characters.</span></h2></div>
+        <p>Each one has its own body, graphic and control types. Click a preset name to browse, drag to reorder, stomp to bypass.</p>
+      </div>
+      <div class="pedals">
+        <article class="pedal reveal" style="--c:var(--yellow)">
+          <figure><img src="assets/screens/pedals/fuzz.png" width="260" height="540" loading="lazy" alt="Yellow Fuzz pedal with a red wobbling blob behind the big FUZZ knob, voice and transistor switches."></figure>
+          <div class="txt"><h3>Fuzz</h3><p>Funky transistor fuzz-wah. A blob wobbles behind the FUZZ knob as you dig in.</p><div class="chips"><span>Fuzz</span><span>Octave</span><span>Synth</span><span>Ring</span><span>Germanium / Silicon</span></div></div>
+        </article>
+        <article class="pedal reveal" style="--c:var(--card)">
+          <figure><img src="assets/screens/pedals/phaser.png" width="310" height="500" loading="lazy" alt="Cream Phaser pedal with a large spiral rate dial, stage selector and Classic, Barber Up and Barber Down modes."></figure>
+          <div class="txt"><h3>Phaser</h3><p>Endless spiral phase, including barber-pole sweeps. The spiral spins at the rate.</p><div class="chips"><span>4–12 stages</span><span>Classic</span><span>Barber up</span><span>Barber down</span></div></div>
+        </article>
+        <article class="pedal reveal" style="--c:var(--ink)">
+          <figure><img src="assets/screens/pedals/octave.png" width="265" height="475" loading="lazy" alt="Black Octave pedal with organ-style faders for Sub 2, Sub 1, Dry and Up over live sine waves."></figure>
+          <div class="txt"><h3>Octave</h3><p>Polyphonic octave choir: organ faders over live sine waves, chords included.</p><div class="chips"><span>Sub 2</span><span>Sub 1</span><span>Dry</span><span>Up</span></div></div>
+        </article>
+        <article class="pedal reveal" style="--c:var(--red)">
+          <figure><img src="assets/screens/pedals/distortion.png" width="273" height="460" loading="lazy" alt="Red Distortion pedal with a row of teeth over a waveform, Drive, Tone and Level knobs and a clip-mode selector."></figure>
+          <div class="txt"><h3>Distortion</h3><p>Diode distortion with selectable clipping. The teeth close as the drive goes up.</p><div class="chips"><span>Silicon</span><span>Asym</span><span>LED</span><span>Germanium</span><span>Rail</span></div></div>
+        </article>
+        <article class="pedal ghost reveal" style="--c:var(--sky)">
+          <figure>
+            <svg class="ghost-art" viewBox="0 0 230 230" role="img" aria-label="Illustration: four bass strings, one vibrating">
+              <rect x="20" y="20" width="190" height="190" rx="22" fill="#9EB8FF" stroke="#F3EEE3" stroke-width="3"/>
+              <g stroke="#121212" stroke-linecap="round"><path d="M60 40v150" stroke-width="7"/><path d="M95 40v150" stroke-width="6"/><path d="M165 40v150" stroke-width="4"/></g>
+              <path d="M130 40c-14 25 14 50 0 75s14 50 0 75" fill="none" stroke="#2D5BFF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M130 40v150" stroke="#121212" stroke-width="5" stroke-linecap="round" opacity=".25"/>
+              <circle cx="186" cy="186" r="9" fill="#FF442B" stroke="#121212" stroke-width="3"/>
+            </svg>
+          </figure>
+          <div class="txt"><h3>Ghost Bass</h3><p>Guitar to bass. Play a line on your guitar and hear it come out as bass.</p><div class="chips"><span>Split</span><span>Twin</span><span>Fretless</span><span>Upright</span><span>Synth</span><span>Fuzz</span></div></div>
+        </article>
+        <article class="pedal reveal" style="--c:var(--sky)">
+          <figure><img src="assets/screens/pedals/reverb.png" width="410" height="475" loading="lazy" alt="Sky-blue Reverb rack unit with a starry arch window, Decay and Size knobs, a freeze switch and interval buttons."></figure>
+          <div class="txt"><h3>Reverb</h3><p>Shimmer reverb rack unit with freeze and pitch intervals for the shimmer voice.</p><div class="chips"><span>Hall</span><span>Cathedral</span><span>Shimmer</span><span>Glacier</span><span>Freeze</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="amp" aria-labelledby="amp-h">
+    <div class="wrap feature">
+      <div class="media reveal">
+        <div class="frame">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Amp &amp; cab</span></div>
+          <img src="assets/web/amp-reverb-1600.png" srcset="assets/web/amp-reverb-1600.png 1600w, assets/screens/amp-reverb.png 3000w" sizes="(max-width: 1020px) 100vw, 720px" width="1600" height="1003" loading="lazy" alt="The amp drawn as a red head on a 4×12 cabinet, a microphone placed at the edge of a speaker cone, next to the distortion and reverb pedals.">
+        </div>
+      </div>
+      <div class="copy reveal">
+        <span class="label">Amp sim</span>
+        <h2>A head on a cab. <span class="mark">Mic it yourself.</span></h2>
+        <p>The amp is drawn as what it is: a head sitting on a cabinet. Pick a cab, then drag the microphone across the speaker cone.</p>
+        <ul class="ticks">
+          <li>Four amp models, including <em>Prism</em></li>
+          <li>Gain, Bass, Mid, Treble, Presence, Master, plus sag, resonance and bright</li>
+          <li>Cabinets: DI, 1×12, 2×12, 4×12, 4×10</li>
+          <li style="--tick:var(--red)">Mic at the centre for bright, toward the edge for dark</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-h">
+    <div class="wrap feature flip">
+      <div class="media reveal">
+        <div class="frame">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Timeline</span></div>
+          <img src="assets/web/timeline-1600.png" srcset="assets/web/timeline-1600.png 1600w, assets/screens/timeline.png 3000w" sizes="(max-width: 1020px) 100vw, 720px" width="1600" height="1003" loading="lazy" alt="The timeline open under a scaled-down pedalboard, with three layered takes on tracks Rhythm L, Lead and Rhythm R, panned left, centre and right.">
+        </div>
+      </div>
+      <div class="copy reveal">
+        <span class="label">Multitrack timeline</span>
+        <h2>Record a part. <span class="mark">Layer the next.</span></h2>
+        <p>The timeline slides up from the bottom while the pedalboard springs and scales to fit. Record takes while the other tracks play back and stack them as you go.</p>
+        <ul class="ticks">
+          <li>Slide clips, trim their edges, cut with <kbd>Alt</kbd>-click or <kbd>S</kbd> at the playhead</li>
+          <li>Per-track pan, gain, mute, solo and arm</li>
+          <li>Zoomable ruler; delete with <kbd>Del</kbd></li>
+          <li style="--tick:var(--sky)">Takes are saved as WAV in <code>~/Music/Prozess</code></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="strings" aria-labelledby="strings-h">
+    <div class="wrap feature">
+      <div class="media reveal">
+        <div class="frame">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>String Sense + Synth</span></div>
+          <img src="assets/web/strings-synth-1600.png" srcset="assets/web/strings-synth-1600.png 1600w, assets/screens/strings-synth.png 3000w" sizes="(max-width: 1020px) 100vw, 720px" width="1600" height="1003" loading="lazy" alt="The experimental drawer open: String Sense showing a detected F4 on string 1 with a fretboard view, and the synth panel with Tape Flutes selected and rows of knobs.">
+        </div>
+      </div>
+      <div class="copy reveal">
+        <span class="label">String Sense + Synth <span class="badge">Experimental</span></span>
+        <h2>Your guitar, <span class="mark">as a controller.</span></h2>
+        <p>A polyphonic pitch and per-string detector turns what you play into MIDI, and a built-in synth plays along.</p>
+        <ul class="ticks">
+          <li>MIDI out on the virtual port <em>Prozess Guitar</em>, with optional per-string channels</li>
+          <li>Per-string calibration</li>
+          <li>Built-in synth with 20 presets and Analog, Organ, Tape and FM engines</li>
+          <li style="--tick:var(--blue)">Metronome with LED beats, tap tempo and volume in the top bar</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="agents" aria-labelledby="agents-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="label">Agent control over MCP</span><h2 id="agents-h">Ask for a tone. <span class="mark">Hear it arrive.</span></h2></div>
+        <p>While it runs, Prozess serves MCP on <code>127.0.0.1:7777</code>, localhost only. An AI agent can build chains, load presets and move knobs live, gliding with smooth ramps while you play.</p>
+      </div>
+      <div class="agent">
+        <div class="term reveal">
+          <div class="bar" aria-hidden="true"><i style="background:#FF442B"></i><i style="background:#FFD024"></i><i style="background:#2D5BFF"></i><span>claude — prozess</span></div>
+<pre><code><span class="p">&gt;</span> <span class="u">Give me a glassy shimmer clean tone, then slowly
+  bring in the octave choir.</span>
+
+<span class="c">● prozess · set_chain</span>
+  <span class="t">octave</span>  <span class="s">"Choir Loft"</span>  off
+  <span class="t">amp</span>     <span class="s">"Glass Clean"</span>
+  <span class="t">reverb</span>  <span class="s">"Shimmer"</span>
+<span class="c">● prozess · set_enabled</span>  <span class="t">octave</span> on
+<span class="c">● prozess · set_params</span>   <span class="t">octave</span>
+  { up: 0.5, sub1: 0.5 }  ramp_ms: <span class="s">6000</span>
+
+<span class="c">Clean amp into a long shimmer. The choir fades in
+over six seconds.</span></code></pre>
+        </div>
+        <div class="side reveal">
+          <h3>Connect Claude Code</h3>
+          <p>Open Prozess, then add it as an HTTP MCP server. Any MCP client that speaks JSON-RPC over HTTP works the same way.</p>
+          <div class="add"><span>$ </span>claude mcp add --transport http prozess http://127.0.0.1:7777/mcp</div>
+          <h3 style="margin-top:34px">Tools</h3>
+          <p>Relative moves (<code>"a bit more"</code>) and <code>ramp_ms</code> glides keep changes musical.</p>
+          <div class="tools">
+            <code>get_state</code><code>list_effect_types</code><code>add_effect</code><code>remove_effect</code><code>move_effect</code><code>set_params</code><code>set_enabled</code><code>load_preset</code><code>set_chain</code><code>set_levels</code><code>metronome</code><code>synth</code><code>audio_devices</code><code>recording</code><code>strings</code><code>view</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="label">Install</span><h2 id="install-h">Four steps, <span class="mark">one extra click.</span></h2></div>
+        <p>Prozess is ad-hoc signed but not yet notarized by Apple, so macOS asks you to confirm the first launch. Requires an Apple Silicon Mac on macOS 13 or later.</p>
+      </div>
+      <div class="steps">
+        <div class="card step reveal">
+          <h3>Download</h3>
+          <p>Grab <a href="https://github.com/YigitSalihEmecen/PROZESS/releases/latest/download/Prozess-macOS-arm64.dmg">Prozess-macOS-arm64.dmg</a> (or the <a href="https://github.com/YigitSalihEmecen/PROZESS/releases/latest/download/Prozess-macOS-arm64.zip">.zip</a>) from the latest release.</p>
+        </div>
+        <div class="card step reveal" style="--n:var(--sky)">
+          <h3>Drag to Applications</h3>
+          <p>Open the disk image and drag <strong>Prozess</strong> into your Applications folder.</p>
+        </div>
+        <div class="card step reveal" style="--n:var(--red)">
+          <h3>Allow the first launch</h3>
+          <p>Right-click the app → <strong>Open</strong>. On macOS 15 and later: System Settings → Privacy &amp; Security → <strong>Open Anyway</strong>.</p>
+        </div>
+        <div class="card step reveal" style="--n:var(--card)">
+          <h3>Allow the microphone</h3>
+          <p>macOS asks for microphone access. That's how it lets apps read your audio interface. Plug in and play.</p>
+        </div>
+      </div>
+      <div class="card note reveal">
+        <span class="ico" aria-hidden="true">!</span>
+        <div>
+          <p><strong>Prefer the terminal?</strong> Clear the quarantine flag once and the app opens normally:</p>
+          <pre><code>xattr -dr com.apple.quarantine /Applications/Prozess.app</code></pre>
+          <p>Every <a href="https://github.com/YigitSalihEmecen/PROZESS/releases">release</a> ships a <code>SHA256SUMS.txt</code> so you can check the download, and the full source is in the repo if you'd rather build it yourself.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="build" aria-labelledby="build-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="label">Build from source</span><h2 id="build-h">Rust all <span class="mark">the way down.</span></h2></div>
+        <p>About 19k lines of Rust: an egui UI over a real-time engine on CoreAudio. Each pedal is its own crate with its own DSP test suite.</p>
+      </div>
+      <div class="build">
+        <div class="card reveal">
+          <h3>Build &amp; run</h3>
+          <p>Needs stable Rust on an Apple Silicon Mac.</p>
+<pre><code><span class="c"># build, bundle and sign ~/Applications/Prozess.app</span>
+./scripts/bundle.sh
+
+<span class="c"># dist/Prozess-macOS-arm64.dmg + .zip + SHA256SUMS.txt</span>
+./scripts/package.sh
+
+<span class="c"># DSP test suites</span>
+cargo test --workspace</code></pre>
+          <p>State lives in <code>~/Library/Application Support/Prozess/state.json</code>.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Workspace</h3>
+          <ul class="tree">
+            <li><code>crates/core</code><span>The <code>Effect</code> contract, DSP helpers and test utilities. See the <a href="https://github.com/YigitSalihEmecen/PROZESS/blob/main/docs/DSP_GUIDE.md">DSP guide</a>.</span></li>
+            <li><code>crates/fuzz … amp</code><span>One crate per pedal: fuzz, phaser, octave, distortion, bass, reverb, amp.</span></li>
+            <li><code>crates/strings</code><span>Polyphonic pitch and per-string detector.</span></li>
+            <li><code>crates/synth</code><span>The built-in synth.</span></li>
+            <li><code>app</code><span>Audio engine (cpal / CoreAudio), MCP server and egui UI.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="final-h">
+    <div class="wrap">
+      <img class="icon reveal" src="assets/icon-256.png" width="132" height="132" loading="lazy" alt="">
+      <h2 id="final-h" class="reveal">Plug in. <span class="mark">Play.</span></h2>
+      <p class="lede reveal">Free download for Apple Silicon Macs on macOS 13 and later.</p>
+      <div class="ctas reveal">
+        <a class="btn primary" href="https://github.com/YigitSalihEmecen/PROZESS/releases/latest/download/Prozess-macOS-arm64.dmg">
+          <span class="tile"><svg aria-hidden="true"><use href="#i-laptop"/></svg></span>
+          <span><b>Download for macOS</b><small>Apple Silicon · .dmg · v0.1.0</small></span>
+        </a>
+        <a class="btn plain" href="https://github.com/YigitSalihEmecen/PROZESS/releases"><b>All releases →</b></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" aria-label="Back to top"><img src="assets/logo.svg" alt="Prozeß" width="215" height="96" loading="lazy"></a>
+    <nav aria-label="Footer">
+      <a href="https://github.com/YigitSalihEmecen/PROZESS">Source</a>
+      <a href="https://github.com/YigitSalihEmecen/PROZESS/releases">Releases</a>
+      <a href="https://github.com/YigitSalihEmecen/PROZESS/issues">Issues</a>
+      <a href="https://github.com/YigitSalihEmecen/PROZESS/blob/main/docs/DSP_GUIDE.md">DSP guide</a>
+    </nav>
+    <small>Prozess v0.1.0 · a native macOS guitar processor, made with Rust and egui.</small>
+  </div>
+</footer>
+
+<script>
+if (document.documentElement.classList.contains('js')) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    io.observe(el);
+  });
+}
+</script>
+</body>
+</html>
