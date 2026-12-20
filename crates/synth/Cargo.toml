@@ -2,6 +2,7 @@
 name = "prozess-synth"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 prozess-core.workspace = true

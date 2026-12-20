@@ -151,3 +151,7 @@ State lives in `~/Library/Application Support/Prozess/state.json`; takes are sav
 - Mac with Apple Silicon, macOS 13 Ventura or later
 - An audio interface for your guitar
 - To build: stable Rust toolchain
+
+## License
+
+[MIT](LICENSE) © 2026 Yigit Salih Emecen

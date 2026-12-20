@@ -5,6 +5,7 @@ members = ["crates/*", "app"]
 [workspace.package]
 edition = "2021"
 version = "0.1.0"
+license = "MIT"
 
 [workspace.dependencies]
 prozess-core = { path = "crates/core" }
