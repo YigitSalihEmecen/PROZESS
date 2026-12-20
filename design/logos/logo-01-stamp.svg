@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 230" width="550" height="230" role="img" aria-label="PROZESS stamp"><title>PROZESS stamp</title>
+<rect x="22" y="22" width="520" height="200" fill="#141414"/>
+<rect x="12" y="12" width="520" height="200" fill="#F5C518" stroke="#141414" stroke-width="6"/>
+<rect x="25" y="25" width="494" height="174" fill="none" stroke="#141414" stroke-width="2.5"/>
+<circle cx="40" cy="40" r="7" fill="#FFFDF7" stroke="#141414" stroke-width="2.5"/><path d="M36 44L44 36" stroke="#141414" stroke-width="2.5"/>
+<circle cx="504" cy="40" r="7" fill="#FFFDF7" stroke="#141414" stroke-width="2.5"/><path d="M500 44L508 36" stroke="#141414" stroke-width="2.5"/>
+<circle cx="40" cy="184" r="7" fill="#FFFDF7" stroke="#141414" stroke-width="2.5"/><path d="M36 188L44 180" stroke="#141414" stroke-width="2.5"/>
+<circle cx="504" cy="184" r="7" fill="#FFFDF7" stroke="#141414" stroke-width="2.5"/><path d="M500 188L508 180" stroke="#141414" stroke-width="2.5"/>
+<path transform="translate(56.0 56) scale(0.9)" fill="#141414" fill-rule="evenodd" d="M0 0H60V52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(119.0 56) scale(0.9)" fill="#141414" fill-rule="evenodd" d="M0 0H60V52H48L62 80H42L26 52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(182.0 56) scale(0.9)" fill="#141414" fill-rule="evenodd" d="M0 0H60V80H0Z M18 18H42V62H18Z"/>
+<path transform="translate(245.0 56) scale(0.9)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18L24 62H60V80H0V62L36 18H0Z"/>
+<path transform="translate(308.0 56) scale(0.9)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18H18V31H50V49H18V62H60V80H0Z"/>
+<path transform="translate(371.0 56) scale(0.9)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path transform="translate(434.0 56) scale(0.9)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<clipPath id="hz"><rect x="56.0" y="140" width="432.0" height="14"/></clipPath><rect x="56.0" y="140" width="432.0" height="14" fill="#F5C518" stroke="#141414" stroke-width="2.5"/><g clip-path="url(#hz)"><path d="M38.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M56.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M74.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M92.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M110.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M128.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M146.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M164.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M182.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M200.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M218.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M236.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M254.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M272.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M290.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M308.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M326.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M344.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M362.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M380.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M398.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M416.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M434.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M452.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M470.0 154l14 -14h9l-14 14z" fill="#141414"/><path d="M488.0 154l14 -14h9l-14 14z" fill="#141414"/></g>
+<text x="56.0" y="184" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="15" letter-spacing="3.2" fill="#141414">SIGNALVERARBEITUNG · TYP GP-01</text>
+<circle cx="480.0" cy="178" r="8" fill="#E8432E" stroke="#141414" stroke-width="3"/>
+</svg>

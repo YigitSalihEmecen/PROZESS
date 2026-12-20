@@ -1,0 +1,7 @@
+[package]
+name = "prozess-octave"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+prozess-core.workspace = true

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 216" width="810" height="216" role="img" aria-label="PROZESS signal"><title>PROZESS signal</title>
+<polygon points="136,56 616,56 666,116 616,176 136,176" fill="#141414"/>
+<polygon points="128,48 608,48 658,108 608,168 128,168" fill="#2F5BFF" stroke="#141414" stroke-width="6" stroke-linejoin="miter"/>
+<path transform="translate(152.0 72) scale(0.9)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="5.56" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(212.0 72) scale(0.9)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="5.56" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V52H48L62 80H42L26 52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(272.0 72) scale(0.9)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="5.56" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V80H0Z M18 18H42V62H18Z"/>
+<path transform="translate(332.0 72) scale(0.9)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="5.56" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18L24 62H60V80H0V62L36 18H0Z"/>
+<path transform="translate(392.0 72) scale(0.9)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="5.56" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18H18V31H50V49H18V62H60V80H0Z"/>
+<path transform="translate(452.0 72) scale(0.9)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="5.56" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path transform="translate(512.0 72) scale(0.9)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="5.56" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path d="M30 108.0 L32 101.6 L34 96.2 L36 92.5 L38 90.7 L40 91.0 L42 92.7 L44 95.0 L46 97.2 L48 98.4 L50 98.2 L52 96.4 L54 93.6 L56 90.3 L58 87.4 L60 85.9 L62 86.3 L64 88.9 L66 93.4 L68 99.3 L70 105.6 L72 111.4 L74 115.8 L76 118.5 L78 119.2 L80 118.4 L82 116.8 L84 115.2 L86 114.4 L88 115.1 L90 117.3 L92 120.8 L94 125.0 L96 129.1 L98 132.0 L100 133.2 L102 132.1 L104 128.9 L106 124.1 L108 118.3 L110 112.7 L112 108.0 L114 104.9 L116 103.6 L118 103.9 L120 105.1 L122 106.4" fill="none" stroke="#E8432E" stroke-width="5" stroke-linejoin="round"/>
+<path d="M660 108H676V82H706V134H736V82H766V108H780" fill="none" stroke="#141414" stroke-width="6"/>
+<circle cx="18" cy="108" r="9" fill="#FFFDF7" stroke="#141414" stroke-width="4"/><circle cx="792" cy="108" r="9" fill="#FFFDF7" stroke="#141414" stroke-width="4"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="600" height="230" role="img" aria-label="PROZESS cable"><title>PROZESS cable</title>
+<path transform="translate(65.0 60) scale(1)" fill="#F5C518" fill-rule="evenodd" d="M0 0H60V52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(135.0 60) scale(1)" fill="#F5C518" fill-rule="evenodd" d="M0 0H60V52H48L62 80H42L26 52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(205.0 60) scale(1)" fill="#F5C518" fill-rule="evenodd" d="M0 0H60V80H0Z M18 18H42V62H18Z"/>
+<path transform="translate(275.0 60) scale(1)" fill="#F5C518" fill-rule="evenodd" d="M0 0H60V18L24 62H60V80H0V62L36 18H0Z"/>
+<path transform="translate(345.0 60) scale(1)" fill="#F5C518" fill-rule="evenodd" d="M0 0H60V18H18V31H50V49H18V62H60V80H0Z"/>
+<path transform="translate(415.0 60) scale(1)" fill="#F5C518" fill-rule="evenodd" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path transform="translate(485.0 60) scale(1)" fill="#F5C518" fill-rule="evenodd" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path transform="translate(60.0 55) scale(1)" fill="#141414" fill-rule="evenodd" d="M0 0H60V52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(130.0 55) scale(1)" fill="#141414" fill-rule="evenodd" d="M0 0H60V52H48L62 80H42L26 52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(200.0 55) scale(1)" fill="#141414" fill-rule="evenodd" d="M0 0H60V80H0Z M18 18H42V62H18Z"/>
+<path transform="translate(270.0 55) scale(1)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18L24 62H60V80H0V62L36 18H0Z"/>
+<path transform="translate(340.0 55) scale(1)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18H18V31H50V49H18V62H60V80H0Z"/>
+<path transform="translate(410.0 55) scale(1)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path transform="translate(480.0 55) scale(1)" fill="#141414" fill-rule="evenodd" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path d="M62 192H226C332 192 350 108 290 108C230 108 248 192 354 192H538" fill="none" stroke="#141414" stroke-width="17"/><path d="M62 192H226C332 192 350 108 290 108C230 108 248 192 354 192H538" fill="none" stroke="#E8432E" stroke-width="9"/>
+<rect x="8" y="186" width="22" height="12" fill="#FFFDF7" stroke="#141414" stroke-width="4"/><rect x="28" y="179" width="30" height="26" fill="#FFFDF7" stroke="#141414" stroke-width="4"/><rect x="56" y="182" width="8" height="20" fill="#141414"/><rect x="572" y="186" width="22" height="12" fill="#FFFDF7" stroke="#141414" stroke-width="4"/><rect x="542" y="179" width="30" height="26" fill="#FFFDF7" stroke="#141414" stroke-width="4"/><rect x="536" y="182" width="8" height="20" fill="#141414"/>
+</svg>

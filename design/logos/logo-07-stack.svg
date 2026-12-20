@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 262" width="300" height="262" role="img" aria-label="PROZESS stack"><title>PROZESS stack</title>
+<rect x="20" y="20" width="272" height="232" fill="#141414"/>
+<rect x="10" y="10" width="272" height="128" fill="#F5C518" stroke="#141414" stroke-width="6"/><rect x="10" y="138" width="272" height="104" fill="#2F5BFF" stroke="#141414" stroke-width="6"/>
+<path transform="translate(19.0 22) scale(1.3)" fill="#141414" fill-rule="evenodd" d="M0 0H60V52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(107.0 22) scale(1.3)" fill="#141414" fill-rule="evenodd" d="M0 0H60V52H48L62 80H42L26 52H18V80H0Z M18 18H42V34H18Z"/>
+<path transform="translate(195.0 22) scale(1.3)" fill="#141414" fill-rule="evenodd" d="M0 0H60V80H0Z M18 18H42V62H18Z"/>
+<path transform="translate(19.5 150) scale(0.98)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="3.06" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18L24 62H60V80H0V62L36 18H0Z"/>
+<path transform="translate(84.3 150) scale(0.98)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="3.06" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18H18V31H50V49H18V62H60V80H0Z"/>
+<path transform="translate(149.1 150) scale(0.98)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="3.06" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<path transform="translate(213.9 150) scale(0.98)" fill="#FFFDF7" fill-rule="evenodd" stroke="#141414" stroke-width="3.06" stroke-linejoin="miter" paint-order="stroke" d="M0 0H60V18H18V31H60V80H0V62H42V49H0Z"/>
+<circle cx="282" cy="10" r="10" fill="#E8432E" stroke="#141414" stroke-width="4"/>
+</svg>

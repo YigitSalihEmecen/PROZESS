@@ -1,0 +1,7 @@
+target/
+/dist/
+/signing/
+.cargo/
+renders/
+*.wav
+.DS_Store
